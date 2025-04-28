@@ -1,0 +1,33 @@
+{
+	"name": "postman-to-playwright",
+	"version": "1.0.0",
+	"description": "Convert Postman collections to Playwright API tests with Cucumber",
+	"main": "index.js",
+	"scripts": {
+		"test:api": "cucumber-js",
+		"convert": "ts-node src/converter/index.ts",
+		"lint": "eslint . --ext .ts"
+	},
+	"keywords": [
+		"postman",
+		"playwright",
+		"api-testing",
+		"cucumber",
+		"gherkin"
+	],
+	"author": "",
+	"license": "MIT",
+	"dependencies": {
+		"@cucumber/cucumber": "^8.0.0",
+		"@playwright/test": "^1.32.0",
+		"dotenv": "^16.0.3",
+		"node-fetch": "^2.7.0"
+	},
+	"devDependencies": {
+		"@types/node": "^18.19.87",
+		"@types/node-fetch": "^2.6.12",
+		"eslint": "^8.37.0",
+		"ts-node": "^10.9.1",
+		"typescript": "^5.0.3"
+	}
+}
