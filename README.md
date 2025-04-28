@@ -145,15 +145,6 @@ graph TD
 
 ---
 
-## 🤖 Powered by
-
-<p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" alt="ChatGPT Logo" width="40" style="margin-right: 40px;"/>
-  <img src="https://playwright.dev/img/playwright-logo.svg" alt="Playwright Logo" width="40"/>
-</p>
-
----
-
 ## License
 
 MIT
